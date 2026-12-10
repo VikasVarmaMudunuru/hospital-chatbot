@@ -1,0 +1,5672 @@
+[
+ {
+  "id": "general_medicine-20261211-08-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-11T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-09-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-11T09:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-10-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-11T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-10-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-11T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-11-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-11T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-11-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-11T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-12-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-11T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-15-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-11T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-16-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-11T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-16-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-11T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-17-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-11T17:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-18-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-11T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-19-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-11T19:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261211-19-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-11T19:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261212-09-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-12T09:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261212-09-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-12T09:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261212-10-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-12T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261212-11-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-12T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261212-12-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-12T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261212-14-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-12T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261212-14-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-12T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261212-15-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-12T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261212-16-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-12T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-08-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-14T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-08-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-14T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-09-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-14T09:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-11-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-14T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-11-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-14T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-12-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-14T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-12-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-14T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-14-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-14T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-14-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-14T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-15-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-14T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-15-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-14T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-16-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-14T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-18-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-14T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261214-19-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-14T19:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261215-08-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-15T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261215-09-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-15T09:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261215-10-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-15T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261215-11-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-15T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261215-12-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-15T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261215-14-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-15T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261215-15-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-15T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261215-16-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-15T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261215-17-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-15T17:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261215-19-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-15T19:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-08-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-16T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-09-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-16T09:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-10-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-16T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-11-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-16T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-14-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-16T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-15-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-16T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-16-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-16T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-16-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-16T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-18-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-16T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-18-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-16T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-19-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-16T19:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261216-19-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-16T19:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-08-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-17T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-08-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-17T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-10-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-17T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-10-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-17T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-11-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-17T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-11-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-17T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-12-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-17T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-14-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-17T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-14-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-17T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-15-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-17T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-16-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-17T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-16-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-17T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-17-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-17T17:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-17-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-17T17:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-18-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-17T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261217-19-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-17T19:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-10-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-18T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-11-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-18T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-12-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-18T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-12-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-18T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-14-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-18T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-14-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-18T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-15-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-18T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-16-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-18T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-16-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-18T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-17-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-18T17:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-17-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-18T17:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-18-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-18T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261218-19-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-18T19:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261219-09-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-19T09:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261219-10-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-19T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261219-11-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-19T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261219-11-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-19T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261219-12-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-19T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261219-14-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-19T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261219-14-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-19T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261219-15-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-19T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261219-16-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-19T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-08-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-21T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-09-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-21T09:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-10-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-21T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-11-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-11-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-12-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-21T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-14-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-14-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-16-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-21T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-17-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-21T17:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-18-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-21T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-18-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-21T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261221-19-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-21T19:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-08-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-22T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-08-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-22T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-09-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-22T09:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-10-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-22T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-14-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-22T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-15-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-22T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-15-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-22T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-16-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-22T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-17-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-22T17:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-17-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-22T17:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-18-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-22T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-18-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-22T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261222-19-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-22T19:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-08-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-23T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-08-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-23T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-09-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-23T09:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-10-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-23T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-10-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-23T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-12-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-23T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-12-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-23T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-14-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-23T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-16-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-23T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-16-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-23T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-17-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-23T17:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-18-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-23T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-18-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-23T18:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261223-19-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-23T19:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-08-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-24T08:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-09-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-24T09:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-10-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-24T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-10-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-24T10:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-11-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-24T11:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-12-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-24T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-12-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-24T12:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-14-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-24T14:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-15-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-24T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-15-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-24T15:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-16-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-24T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-16-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-24T16:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-17-1",
+  "dept": "general_medicine",
+  "doctor": "Dr Sara Nasser",
+  "start": "2026-12-24T17:00",
+  "booked": false
+ },
+ {
+  "id": "general_medicine-20261224-19-0",
+  "dept": "general_medicine",
+  "doctor": "Dr Arjun Pillai",
+  "start": "2026-12-24T19:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-08-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-11T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-08-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-11T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-09-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-11T09:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-09-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-11T09:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-10-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-11T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-10-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-11T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-11-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-11T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-11-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-11T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-12-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-11T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-12-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-11T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-14-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-11T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261211-15-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-11T15:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261212-10-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-12T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261212-11-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-12T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261212-11-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-12T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261214-08-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-14T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261214-09-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-14T09:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261214-10-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-14T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261214-12-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-14T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261214-14-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-14T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261214-14-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-14T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261214-15-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-14T15:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261214-15-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-14T15:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261214-16-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-14T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261214-16-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-14T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261215-08-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-15T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261215-09-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-15T09:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261215-10-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-15T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261215-10-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-15T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261215-11-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-15T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261215-12-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-15T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261215-14-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-15T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261215-15-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-15T15:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261216-09-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-16T09:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261216-09-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-16T09:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261216-10-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-16T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261216-11-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-16T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261216-14-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-16T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261216-16-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-16T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261217-08-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-17T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261217-08-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-17T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261217-09-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-17T09:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261217-11-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-17T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261217-12-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-17T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261217-12-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-17T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261217-14-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-17T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261217-16-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-17T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-08-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-18T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-09-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-18T09:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-10-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-18T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-10-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-18T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-11-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-18T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-11-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-18T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-12-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-18T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-14-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-18T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-14-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-18T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-15-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-18T15:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-15-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-18T15:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-16-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-18T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261218-16-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-18T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261219-10-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-19T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261219-11-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-19T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261219-12-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-19T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-08-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-21T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-08-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-21T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-09-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-21T09:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-10-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-21T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-10-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-21T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-11-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-11-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-12-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-21T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-12-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-21T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-14-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-14-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-15-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-21T15:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-16-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-21T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261221-16-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-21T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261222-08-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-22T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261222-09-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-22T09:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261222-10-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-22T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261222-12-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-22T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261222-14-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-22T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261222-15-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-22T15:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261222-16-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-22T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261222-16-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-22T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261223-08-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-23T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261223-09-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-23T09:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261223-11-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-23T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261223-12-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-23T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261223-12-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-23T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261223-15-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-23T15:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261223-15-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-23T15:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261223-16-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-23T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-08-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-24T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-08-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-24T08:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-10-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-24T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-10-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-24T10:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-11-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-24T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-11-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-24T11:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-12-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-24T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-12-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-24T12:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-14-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-24T14:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-15-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-24T15:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-16-0",
+  "dept": "cardiology",
+  "doctor": "Dr Farah Haddad",
+  "start": "2026-12-24T16:00",
+  "booked": false
+ },
+ {
+  "id": "cardiology-20261224-16-1",
+  "dept": "cardiology",
+  "doctor": "Dr Omar Siddiqui",
+  "start": "2026-12-24T16:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261211-09-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-11T09:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261211-10-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-11T10:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261211-11-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-11T11:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261211-12-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-11T12:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261211-14-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-11T14:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261211-15-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-11T15:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261211-16-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-11T16:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261214-10-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-14T10:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261214-11-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-14T11:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261214-12-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-14T12:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261214-14-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-14T14:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261214-15-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-14T15:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261215-09-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-15T09:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261215-10-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-15T10:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261215-11-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-15T11:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261215-14-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-15T14:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261216-08-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-16T08:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261216-09-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-16T09:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261216-10-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-16T10:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261216-11-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-16T11:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261216-14-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-16T14:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261216-16-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-16T16:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261217-08-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-17T08:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261217-09-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-17T09:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261217-10-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-17T10:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261217-11-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-17T11:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261217-12-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-17T12:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261217-14-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-17T14:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261217-15-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-17T15:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261218-09-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-18T09:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261218-11-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-18T11:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261218-12-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-18T12:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261218-16-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-18T16:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261221-10-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-21T10:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261221-11-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261221-12-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-21T12:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261221-14-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261221-15-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-21T15:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261221-16-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-21T16:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261222-08-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-22T08:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261222-09-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-22T09:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261222-11-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-22T11:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261222-15-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-22T15:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261222-16-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-22T16:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261223-08-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-23T08:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261223-10-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-23T10:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261223-11-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-23T11:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261223-14-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-23T14:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261223-16-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-23T16:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261224-08-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-24T08:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261224-12-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-24T12:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261224-14-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-24T14:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261224-15-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-24T15:00",
+  "booked": false
+ },
+ {
+  "id": "dermatology-20261224-16-0",
+  "dept": "dermatology",
+  "doctor": "Dr Leena Varghese",
+  "start": "2026-12-24T16:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261211-08-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-11T08:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261211-09-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-11T09:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261211-10-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-11T10:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261211-11-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-11T11:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261211-14-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-11T14:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261211-15-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-11T15:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261211-16-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-11T16:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261212-09-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-12T09:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261212-11-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-12T11:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261212-12-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-12T12:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261214-09-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-14T09:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261214-14-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-14T14:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261214-16-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-14T16:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261215-08-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-15T08:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261215-10-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-15T10:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261215-12-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-15T12:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261215-14-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-15T14:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261215-15-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-15T15:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261216-08-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-16T08:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261216-09-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-16T09:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261216-12-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-16T12:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261216-14-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-16T14:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261217-08-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-17T08:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261217-09-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-17T09:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261217-10-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-17T10:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261217-16-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-17T16:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261218-08-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-18T08:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261218-11-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-18T11:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261218-12-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-18T12:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261218-16-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-18T16:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261219-10-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-19T10:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261219-11-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-19T11:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261219-12-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-19T12:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261221-08-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-21T08:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261221-11-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261221-12-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-21T12:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261221-14-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261221-15-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-21T15:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261222-08-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-22T08:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261222-11-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-22T11:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261222-12-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-22T12:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261222-14-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-22T14:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261222-16-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-22T16:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261223-08-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-23T08:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261223-09-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-23T09:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261223-12-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-23T12:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261223-14-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-23T14:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261223-16-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-23T16:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261224-08-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-24T08:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261224-09-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-24T09:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261224-10-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-24T10:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261224-12-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-24T12:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261224-14-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-24T14:00",
+  "booked": false
+ },
+ {
+  "id": "orthopaedics-20261224-15-0",
+  "dept": "orthopaedics",
+  "doctor": "Dr James Okafor",
+  "start": "2026-12-24T15:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261211-10-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-11T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261211-11-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-11T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261211-11-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-11T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261211-12-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-11T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261211-12-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-11T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261211-14-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-11T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261211-14-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-11T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261211-15-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-11T15:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261212-09-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-12T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261212-09-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-12T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261212-10-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-12T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261212-10-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-12T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261212-11-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-12T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261212-12-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-12T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-08-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-14T08:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-08-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-14T08:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-09-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-14T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-10-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-14T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-10-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-14T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-11-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-14T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-12-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-14T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-12-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-14T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-14-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-14T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-15-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-14T15:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-16-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-14T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-16-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-14T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261214-17-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-14T17:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261215-08-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-15T08:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261215-09-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-15T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261215-10-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-15T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261215-11-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-15T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261215-11-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-15T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261215-12-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-15T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261215-14-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-15T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261215-15-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-15T15:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261215-15-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-15T15:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261215-16-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-15T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261215-16-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-15T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-08-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-16T08:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-09-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-16T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-10-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-16T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-10-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-16T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-11-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-16T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-12-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-16T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-14-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-16T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-15-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-16T15:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-15-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-16T15:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-16-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-16T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-17-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-16T17:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261216-17-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-16T17:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261217-08-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-17T08:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261217-09-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-17T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261217-09-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-17T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261217-10-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-17T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261217-12-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-17T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261217-12-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-17T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261217-14-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-17T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261217-15-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-17T15:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261217-16-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-17T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261217-16-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-17T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261217-17-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-17T17:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261218-08-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-18T08:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261218-09-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-18T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261218-10-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-18T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261218-11-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-18T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261218-11-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-18T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261218-12-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-18T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261218-14-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-18T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261218-14-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-18T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261218-16-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-18T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261218-17-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-18T17:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261218-17-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-18T17:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261219-09-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-19T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261219-10-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-19T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261219-10-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-19T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261219-11-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-19T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261219-11-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-19T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261219-12-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-19T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261219-12-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-19T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-09-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-21T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-09-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-21T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-10-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-21T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-11-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-12-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-21T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-12-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-21T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-14-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-14-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-15-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-21T15:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-16-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-21T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-17-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-21T17:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261221-17-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-21T17:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-08-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-22T08:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-09-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-22T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-09-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-22T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-10-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-22T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-10-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-22T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-11-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-22T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-12-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-22T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-12-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-22T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-14-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-22T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-14-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-22T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-15-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-22T15:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-16-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-22T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-16-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-22T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-17-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-22T17:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261222-17-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-22T17:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261223-08-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-23T08:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261223-09-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-23T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261223-11-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-23T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261223-11-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-23T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261223-12-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-23T12:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261223-14-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-23T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261223-14-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-23T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261223-15-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-23T15:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261223-16-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-23T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261223-16-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-23T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261223-17-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-23T17:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261224-09-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-24T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261224-09-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-24T09:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261224-10-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-24T10:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261224-11-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-24T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261224-11-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-24T11:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261224-14-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-24T14:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261224-16-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-24T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261224-16-1",
+  "dept": "paediatrics",
+  "doctor": "Dr Yusuf Rahman",
+  "start": "2026-12-24T16:00",
+  "booked": false
+ },
+ {
+  "id": "paediatrics-20261224-17-0",
+  "dept": "paediatrics",
+  "doctor": "Dr Mei Lin Tan",
+  "start": "2026-12-24T17:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261211-08-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-11T08:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261211-10-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-11T10:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261211-11-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-11T11:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261211-12-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-11T12:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261211-15-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-11T15:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261214-10-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-14T10:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261214-12-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-14T12:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261214-14-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-14T14:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261214-15-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-14T15:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261214-16-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-14T16:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261215-08-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-15T08:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261215-09-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-15T09:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261215-10-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-15T10:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261215-11-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-15T11:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261215-12-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-15T12:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261215-15-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-15T15:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261215-16-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-15T16:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261216-08-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-16T08:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261216-10-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-16T10:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261216-11-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-16T11:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261216-12-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-16T12:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261216-14-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-16T14:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261217-08-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-17T08:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261217-10-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-17T10:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261217-11-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-17T11:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261217-16-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-17T16:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261218-09-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-18T09:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261218-10-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-18T10:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261218-14-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-18T14:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261218-15-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-18T15:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261218-16-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-18T16:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261221-08-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-21T08:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261221-09-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-21T09:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261221-10-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-21T10:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261221-11-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261221-12-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-21T12:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261221-15-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-21T15:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261222-09-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-22T09:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261222-10-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-22T10:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261222-11-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-22T11:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261222-14-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-22T14:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261222-15-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-22T15:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261222-16-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-22T16:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261223-09-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-23T09:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261223-10-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-23T10:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261223-11-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-23T11:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261223-12-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-23T12:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261223-15-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-23T15:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261223-16-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-23T16:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261224-09-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-24T09:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261224-10-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-24T10:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261224-12-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-24T12:00",
+  "booked": false
+ },
+ {
+  "id": "obgyn-20261224-14-0",
+  "dept": "obgyn",
+  "doctor": "Dr Hana Al Mansoori",
+  "start": "2026-12-24T14:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261211-09-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-11T09:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261211-12-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-11T12:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261211-14-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-11T14:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261214-08-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-14T08:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261214-10-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-14T10:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261214-11-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-14T11:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261214-12-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-14T12:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261214-15-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-14T15:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261215-11-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-15T11:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261215-12-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-15T12:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261215-15-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-15T15:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261216-08-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-16T08:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261216-10-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-16T10:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261216-11-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-16T11:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261216-14-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-16T14:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261216-15-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-16T15:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261217-08-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-17T08:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261217-10-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-17T10:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261217-11-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-17T11:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261217-14-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-17T14:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261218-08-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-18T08:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261218-09-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-18T09:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261218-14-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-18T14:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261221-08-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-21T08:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261221-10-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-21T10:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261221-11-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261221-12-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-21T12:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261221-14-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261221-15-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-21T15:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261222-08-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-22T08:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261222-10-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-22T10:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261222-11-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-22T11:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261222-15-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-22T15:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261223-10-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-23T10:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261223-11-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-23T11:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261223-12-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-23T12:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261223-15-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-23T15:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261224-09-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-24T09:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261224-11-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-24T11:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261224-12-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-24T12:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261224-14-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-24T14:00",
+  "booked": false
+ },
+ {
+  "id": "ent-20261224-15-0",
+  "dept": "ent",
+  "doctor": "Dr Karim Fawzi",
+  "start": "2026-12-24T15:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261211-08-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-11T08:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261211-10-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-11T10:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261211-11-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-11T11:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261211-14-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-11T14:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261211-15-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-11T15:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261214-08-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-14T08:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261214-14-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-14T14:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261214-15-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-14T15:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261215-09-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-15T09:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261215-11-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-15T11:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261215-12-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-15T12:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261215-14-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-15T14:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261215-15-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-15T15:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261216-09-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-16T09:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261216-10-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-16T10:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261216-11-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-16T11:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261216-12-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-16T12:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261216-14-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-16T14:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261216-15-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-16T15:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261217-08-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-17T08:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261217-10-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-17T10:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261217-11-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-17T11:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261217-12-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-17T12:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261217-14-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-17T14:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261217-15-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-17T15:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261218-08-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-18T08:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261218-10-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-18T10:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261218-11-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-18T11:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261218-12-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-18T12:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261218-14-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-18T14:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261218-15-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-18T15:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261221-08-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-21T08:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261221-11-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261221-12-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-21T12:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261221-14-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261221-15-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-21T15:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261222-08-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-22T08:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261222-11-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-22T11:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261222-12-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-22T12:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261222-14-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-22T14:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261222-15-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-22T15:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261223-09-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-23T09:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261223-10-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-23T10:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261223-11-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-23T11:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261223-12-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-23T12:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261224-09-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-24T09:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261224-10-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-24T10:00",
+  "booked": false
+ },
+ {
+  "id": "ophthalmology-20261224-15-0",
+  "dept": "ophthalmology",
+  "doctor": "Dr Elena Petrova",
+  "start": "2026-12-24T15:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261211-07-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-11T07:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261211-08-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-11T08:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261211-11-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-11T11:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261211-12-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-11T12:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261211-14-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-11T14:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261211-15-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-11T15:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261211-18-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-11T18:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261211-19-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-11T19:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261211-20-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-11T20:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261212-08-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-12T08:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261212-09-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-12T09:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261212-11-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-12T11:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261212-12-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-12T12:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261212-14-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-12T14:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261212-15-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-12T15:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261214-07-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-14T07:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261214-09-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-14T09:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261214-10-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-14T10:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261214-11-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-14T11:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261214-16-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-14T16:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261214-19-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-14T19:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261214-20-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-14T20:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261215-07-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-15T07:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261215-10-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-15T10:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261215-11-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-15T11:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261215-12-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-15T12:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261215-16-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-15T16:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261215-17-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-15T17:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261215-19-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-15T19:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261215-20-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-15T20:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261216-08-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-16T08:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261216-09-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-16T09:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261216-10-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-16T10:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261216-11-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-16T11:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261216-12-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-16T12:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261216-14-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-16T14:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261216-15-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-16T15:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261216-16-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-16T16:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261216-18-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-16T18:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261216-19-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-16T19:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261216-20-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-16T20:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261217-08-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-17T08:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261217-09-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-17T09:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261217-10-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-17T10:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261217-11-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-17T11:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261217-12-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-17T12:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261217-14-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-17T14:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261217-15-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-17T15:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261217-18-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-17T18:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261217-20-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-17T20:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261218-07-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-18T07:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261218-08-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-18T08:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261218-09-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-18T09:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261218-10-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-18T10:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261218-11-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-18T11:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261218-12-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-18T12:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261218-14-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-18T14:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261218-17-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-18T17:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261218-19-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-18T19:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261218-20-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-18T20:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261219-08-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-19T08:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261219-09-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-19T09:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261219-10-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-19T10:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261219-12-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-19T12:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261219-15-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-19T15:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261221-08-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-21T08:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261221-10-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-21T10:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261221-11-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261221-12-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-21T12:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261221-14-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261221-15-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-21T15:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261221-16-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-21T16:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261221-17-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-21T17:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261221-19-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-21T19:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261221-20-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-21T20:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261222-08-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-22T08:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261222-09-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-22T09:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261222-10-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-22T10:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261222-11-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-22T11:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261222-12-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-22T12:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261222-14-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-22T14:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261222-15-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-22T15:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261222-16-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-22T16:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261222-18-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-22T18:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261222-19-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-22T19:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261222-20-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-22T20:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261223-07-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-23T07:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261223-08-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-23T08:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261223-09-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-23T09:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261223-10-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-23T10:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261223-11-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-23T11:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261223-17-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-23T17:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261223-19-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-23T19:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261223-20-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-23T20:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261224-07-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-24T07:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261224-08-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-24T08:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261224-09-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-24T09:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261224-10-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-24T10:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261224-14-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-24T14:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261224-17-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-24T17:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261224-18-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-24T18:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261224-19-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-24T19:00",
+  "booked": false
+ },
+ {
+  "id": "radiology-20261224-20-0",
+  "dept": "radiology",
+  "doctor": "Imaging Team",
+  "start": "2026-12-24T20:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261211-08-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-11T08:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261211-09-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-11T09:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261211-10-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-11T10:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261211-12-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-11T12:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261211-14-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-11T14:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261211-15-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-11T15:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261211-16-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-11T16:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261212-08-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-12T08:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261212-09-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-12T09:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261212-10-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-12T10:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261212-12-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-12T12:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261214-09-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-14T09:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261214-10-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-14T10:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261214-11-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-14T11:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261214-12-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-14T12:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261214-14-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-14T14:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261214-15-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-14T15:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261214-16-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-14T16:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261215-08-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-15T08:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261215-09-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-15T09:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261215-11-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-15T11:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261215-16-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-15T16:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261215-18-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-15T18:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261216-09-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-16T09:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261216-11-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-16T11:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261216-12-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-16T12:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261216-14-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-16T14:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261216-15-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-16T15:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261216-16-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-16T16:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261216-17-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-16T17:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261217-09-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-17T09:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261217-11-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-17T11:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261217-12-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-17T12:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261217-14-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-17T14:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261217-15-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-17T15:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261217-16-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-17T16:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261217-17-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-17T17:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261217-18-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-17T18:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261218-08-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-18T08:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261218-09-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-18T09:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261218-10-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-18T10:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261218-12-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-18T12:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261218-14-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-18T14:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261218-15-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-18T15:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261219-08-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-19T08:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261219-10-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-19T10:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261219-12-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-19T12:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261221-08-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-21T08:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261221-09-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-21T09:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261221-11-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-21T11:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261221-14-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-21T14:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261221-15-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-21T15:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261221-17-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-21T17:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261221-18-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-21T18:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261222-08-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-22T08:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261222-12-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-22T12:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261222-14-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-22T14:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261222-15-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-22T15:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261222-17-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-22T17:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261222-18-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-22T18:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261223-08-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-23T08:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261223-09-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-23T09:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261223-11-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-23T11:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261223-12-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-23T12:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261223-14-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-23T14:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261223-15-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-23T15:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261223-16-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-23T16:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261223-17-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-23T17:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261224-08-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-24T08:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261224-09-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-24T09:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261224-10-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-24T10:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261224-11-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-24T11:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261224-12-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-24T12:00",
+  "booked": false
+ },
+ {
+  "id": "physiotherapy-20261224-18-0",
+  "dept": "physiotherapy",
+  "doctor": "Physiotherapy Team",
+  "start": "2026-12-24T18:00",
+  "booked": false
+ }
+]
