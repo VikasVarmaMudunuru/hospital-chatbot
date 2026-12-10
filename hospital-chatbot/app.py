@@ -103,17 +103,11 @@ with gr.Blocks(theme=HOSPITAL_THEME, css=CUSTOM_CSS, title="Crescent Bay General
 
     state = gr.State()
 
-    chatbot = gr.Chatbot(
+chatbot = gr.Chatbot(
         label="Patient Support Desk",
         height=440,
         show_label=False,
-        bubble_full_width=False,
-        placeholder=(
-            "<strong>Welcome to Crescent Bay General Hospital!</strong><br>"
-            "Ask me about booking an appointment, finding a department, lab tests, or hospital hours."
-        ),
     )
-
     with gr.Row():
         box = gr.Textbox(
             placeholder="Type your question here (e.g., 'Book a Cardiology appointment' or 'Where is Radiology?')...",
