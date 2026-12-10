@@ -10,4 +10,4 @@ services:
       - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
       - CBGH_MODEL=${CBGH_MODEL:-claude-haiku-4-5-20251001}
     volumes:
-      - ./hospital-chatbot/reports:/app/reports
+      - ./reports:/app/reports
