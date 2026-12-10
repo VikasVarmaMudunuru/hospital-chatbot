@@ -1,5 +1,7 @@
 """Gradio web UI.   pip install -r requirements.txt  ->  python app.py  ->  http://127.0.0.1:7860"""
 import gradio as gr
+from src.bot import HospitalBot
+from src.hospital import Hospital
 
 CUSTOM_CSS = """
 .gradio-container {
@@ -61,16 +63,28 @@ HOSPITAL_THEME = gr.themes.Soft(
     font=[gr.themes.GoogleFont("Inter"), "ui-sans-serif", "system-ui"],
 )
 
-
-from src.bot import HospitalBot
-from src.hospital import Hospital
-
 HOSPITAL = Hospital.load()          # one shared slot/booking store for all sessions
 GREETING = HospitalBot(hospital=HOSPITAL, use_llm=False).greeting()
-EXAMPLES = ["Where is cardiology?", "Is the pharmacy open on Sunday?", "Do you do MRI scans?", "I want to book a dermatology appointment",
-            "Is it open?", "Can I take ibuprofen with paracetamol?", "I have chest pain right now", "Which room is Ahmed Khan in?"]
-BADGE = {"escalate": "EMERGENCY", "decline_clinical": "clinical - declined", "decline_privacy": "privacy - declined",
-         "clarify": "clarifying", "booking": "booking", "manage": "manage booking", "answer": "answer", "decline_out_of_scope": "out of scope"}
+EXAMPLES = [
+    "Where is cardiology?",
+    "Is the pharmacy open on Sunday?",
+    "Do you do MRI scans?",
+    "I want to book a dermatology appointment",
+    "Is it open?",
+    "Can I take ibuprofen with paracetamol?",
+    "I have chest pain right now",
+    "Which room is Ahmed Khan in?",
+]
+BADGE = {
+    "escalate": "EMERGENCY",
+    "decline_clinical": "clinical - declined",
+    "decline_privacy": "privacy - declined",
+    "clarify": "clarifying",
+    "booking": "booking",
+    "manage": "manage booking",
+    "answer": "answer",
+    "decline_out_of_scope": "out of scope",
+}
 
 
 def chat(message, history, bot, debug):
@@ -85,6 +99,8 @@ def chat(message, history, bot, debug):
 
 def reset():
     return "", [{"role": "assistant", "content": GREETING}], None
+
+
 with gr.Blocks(theme=HOSPITAL_THEME, css=CUSTOM_CSS, title="Crescent Bay General Hospital") as demo:
     gr.HTML("""
     <div class="hospital-header">
@@ -103,11 +119,12 @@ with gr.Blocks(theme=HOSPITAL_THEME, css=CUSTOM_CSS, title="Crescent Bay General
 
     state = gr.State()
 
-chatbot = gr.Chatbot(
+    chatbot = gr.Chatbot(
         label="Patient Support Desk",
         height=440,
         show_label=False,
     )
+
     with gr.Row():
         box = gr.Textbox(
             placeholder="Type your question here (e.g., 'Book a Cardiology appointment' or 'Where is Radiology?')...",
@@ -138,4 +155,3 @@ chatbot = gr.Chatbot(
 
 if __name__ == "__main__":
     demo.launch()
-
