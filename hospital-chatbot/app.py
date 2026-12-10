@@ -44,13 +44,17 @@ CUSTOM_CSS = """
     font-weight: 500;
 }
 .emergency-strip {
-    background-color: #fef2f2;
-    border-left: 4px solid #dc2626;
-    color: #991b1b;
-    padding: 10px 14px;
+    background-color: #7f1d1d !important;
+    border-left: 5px solid #ef4444 !important;
+    color: #fef2f2 !important;
+    padding: 12px 16px;
     border-radius: 8px;
-    font-size: 0.85rem;
+    font-size: 0.9rem;
     margin-bottom: 12px;
+}
+.emergency-strip strong {
+    color: #ffffff !important;
+    font-weight: 700;
 }
 footer { display: none !important; }
 """
