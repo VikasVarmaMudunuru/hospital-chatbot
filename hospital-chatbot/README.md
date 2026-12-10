@@ -1,4 +1,4 @@
-# Crescent Bay Hospital Assistant --- Problem 2
+# Crescent Bay Hospital Assistant - Problem 2
 
 An admin chatbot for a **fictional Dubai hospital**. It answers
 questions about opening hours, directions, tests and services, visiting,
